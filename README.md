@@ -1,24 +1,35 @@
-  ㅤ ㅤㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ![](https://komarev.com/ghpvc/?username=your-github-username&color=008b8b&style=plastic&label=hallucinations) 
+  ㅤ ㅤㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ  ㅤ ㅤ ㅤ ![](https://komarev.com/ghpvc/?username=your-github-username&color=&style=plastic&label= (∩´͈ ᴖ `͈∩ ྀི)) 
 
 <div align="center">
 
-<img src= "https://file.garden/adIzTYUl0F9NXJnQ/Untitled497_20261127201025.png" width="400"  align="left">
+<img src= "https://file.garden/adIzTYUl0F9NXJnQ/Untitled506_20261223213628.png" width="300"  align="left">
 </br>
 </br>
 </br>
 </br>
 </br>
-seanㅤ 𓏏ㅤkami
+seanㅤ ༢𓈒ㅤ kami
 </br>
 nonbinaryㅤ 𓈒ㅤ he ╱ㅤ they
 </br>
-sx549ㅤ 5w6ㅤ ✿ㅤ 15yo
+so974ㅤ ✿ㅤ 9w8ㅤ 
 </br>
 </br>
 </br>
-very anxious, timid
+very anxious , timid
 </br>
-shy and awkward  . . 
+shy and awkward  𓈒  𓈒
 </br>
 </br>
-c + h is encouraged for anyone and everyone  :) 
+c + h is encouraged for anyone and everyone   <img src= "https://file.garden/adIzTYUl0F9NXJnQ/67a6649dfeb7f47049da2aa0c11a8a73.gif" width="300"  align="center">
+</br>
+</br>
+</br>
+<img src= "https://file.garden/adIzTYUl0F9NXJnQ/Untitled506_20261223221136.png" width="300"  align="center">
+</br>
+</br>
+</br>
+</br>
+</br>
+</br>
+<img src= "https://file.garden/adIzTYUl0F9NXJnQ/Untitled506_20261223213734.png" width="330"  align="right">
