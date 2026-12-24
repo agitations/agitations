@@ -1,4 +1,5 @@
-  ㅤ ㅤㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ![](https://komarev.com/ghpvc/?username=your-github-username&color=8b008b&style=plastic&label=𖧁୧𖾞+ㅤ ) 
+  ㅤ ㅤㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ![](https://komarev.com/ghpvc/?username=your-github-username&color=8b008b&style=plastic&label=𖧁୧𖾞 ) 
+  (//✚ . ^) ໒꒱
 
 <div align="center">
 
@@ -9,7 +10,7 @@
 </p>
 <img src= "https://file.garden/adIzTYUl0F9NXJnQ/2ce4a3b9efbfed80c0cd32080a54108a.gif" width="30"  align="center"> 
 </br>
-${\textsf{\color{#800080} sean }}$ㅤ ༢𓈒ㅤ ${\textsf{\color{#556b2f} kami }}$
+ seanㅤ ༢𓈒ㅤ kami
 </br>
 nonbinaryㅤ 𓈒ㅤ he ╱ㅤ they
 </br>
