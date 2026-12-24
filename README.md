@@ -1,4 +1,4 @@
-  ㅤ ㅤㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ![](https://komarev.com/ghpvc/?username=your-github-username&color=8b008b&style=plastic&label=⋂⑅⋂) 
+  ㅤ ㅤㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ㅤ ![](https://komarev.com/ghpvc/?username=your-github-username&color=8b008b&style=plastic&label=𖧁୧𖾞+ㅤ ) 
 
 <div align="center">
 
@@ -8,13 +8,13 @@
 </br>
 </br>
 </br>
-<img src= "https://file.garden/adIzTYUl0F9NXJnQ/2ce4a3b9efbfed80c0cd32080a54108a.gif" width="50"  align="center"> seanㅤ ༢𓈒ㅤ kami
+<img src= "https://file.garden/adIzTYUl0F9NXJnQ/2ce4a3b9efbfed80c0cd32080a54108a.gif" width="30"  align="center"> seanㅤ ༢𓈒ㅤ kami
 </br>
 nonbinaryㅤ 𓈒ㅤ he ╱ㅤ they
 </br>
 so974ㅤ ✿ㅤ 9w8ㅤ 
 </br>
-</br>
+</br> ⏔⏔ ⏔⏔
 </br>
 very anxious , timid
 </br>
