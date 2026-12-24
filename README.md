@@ -6,9 +6,10 @@
 </br>
 </br>
 </br>
+</p>
+<img src= "https://file.garden/adIzTYUl0F9NXJnQ/2ce4a3b9efbfed80c0cd32080a54108a.gif" width="30"  align="center"> 
 </br>
-</br>
-<img src= "https://file.garden/adIzTYUl0F9NXJnQ/2ce4a3b9efbfed80c0cd32080a54108a.gif" width="30"  align="center"> seanㅤ ༢𓈒ㅤ kami
+${\textsf{\color{#800080} sean }}$ㅤ ༢𓈒ㅤ ${\textsf{\color{#556b2f} kami }}$
 </br>
 nonbinaryㅤ 𓈒ㅤ he ╱ㅤ they
 </br>
